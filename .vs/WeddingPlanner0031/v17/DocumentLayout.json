@@ -1,0 +1,449 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\eventservice0031\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|solutionrelative:eventservice0031\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\guestservice0031\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|solutionrelative:guestservice0031\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\taskservice0031\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|solutionrelative:taskservice0031\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\taskservice0031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|solutionrelative:taskservice0031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\guestservice0031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|solutionrelative:guestservice0031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\eventservice0031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|solutionrelative:eventservice0031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E2187E8-9237-469C-A3E0-F25A7C63135F}|ApiGateway0031\\ApiGateway0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\apigateway0031\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E2187E8-9237-469C-A3E0-F25A7C63135F}|ApiGateway0031\\ApiGateway0031.csproj|solutionrelative:apigateway0031\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E2187E8-9237-469C-A3E0-F25A7C63135F}|ApiGateway0031\\ApiGateway0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\apigateway0031\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E2187E8-9237-469C-A3E0-F25A7C63135F}|ApiGateway0031\\ApiGateway0031.csproj|solutionrelative:apigateway0031\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E2187E8-9237-469C-A3E0-F25A7C63135F}|ApiGateway0031\\ApiGateway0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\apigateway0031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E2187E8-9237-469C-A3E0-F25A7C63135F}|ApiGateway0031\\ApiGateway0031.csproj|solutionrelative:apigateway0031\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\guestservice0031\\controllers\\guestscontroller0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|solutionrelative:guestservice0031\\controllers\\guestscontroller0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\taskservice0031\\controllers\\taskscontroller0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|solutionrelative:taskservice0031\\controllers\\taskscontroller0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\taskservice0031\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|solutionrelative:taskservice0031\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\guestservice0031\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|solutionrelative:guestservice0031\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\eventservice0031\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|solutionrelative:eventservice0031\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\eventservice0031\\migrations\\20251018094404_auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|solutionrelative:eventservice0031\\migrations\\20251018094404_auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\taskservice0031\\data\\taskdbcontext0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|solutionrelative:taskservice0031\\data\\taskdbcontext0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\taskservice0031\\models\\task0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|solutionrelative:taskservice0031\\models\\task0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\guestservice0031\\data\\guestdbcontext0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|solutionrelative:guestservice0031\\data\\guestdbcontext0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\guestservice0031\\models\\guest0033.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|solutionrelative:guestservice0031\\models\\guest0033.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\eventservice0031\\models\\event0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|solutionrelative:eventservice0031\\models\\event0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\eventservice0031\\data\\eventdbcontext0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|solutionrelative:eventservice0031\\data\\eventdbcontext0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\eventservice0031\\controllers\\eventscontroller0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0CABFA3-EC5F-4F24-A1BD-8C5BCF6775B2}|EventService0031\\EventService0031.csproj|solutionrelative:eventservice0031\\controllers\\eventscontroller0031.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\taskservice0031\\migrations\\20251018100932_auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20186D3A-A505-4810-A446-BE8F72CD3945}|TaskService0031\\TaskService0031.csproj|solutionrelative:taskservice0031\\migrations\\20251018100932_auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|c:\\users\\pamudi\\downloads\\weddingplanner0031 1\\weddingplanner0031\\guestservice0031\\migrations\\20251018100859_auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FA5CEC9-CEEF-4765-B2AB-D76BA2FCC2AA}|GuestService0031\\GuestService0031.csproj|solutionrelative:guestservice0031\\migrations\\20251018100859_auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Program.cs",
+              "RelativeDocumentMoniker": "EventService0031\\Program.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Program.cs",
+              "RelativeToolTip": "EventService0031\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:05:35.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GuestsController0031.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Controllers\\GuestsController0031.cs",
+              "RelativeDocumentMoniker": "GuestService0031\\Controllers\\GuestsController0031.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Controllers\\GuestsController0031.cs",
+              "RelativeToolTip": "GuestService0031\\Controllers\\GuestsController0031.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:07:56.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Program.cs",
+              "RelativeDocumentMoniker": "GuestService0031\\Program.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Program.cs",
+              "RelativeToolTip": "GuestService0031\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:23:30.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\ApiGateway0031\\ocelot.json",
+              "RelativeDocumentMoniker": "ApiGateway0031\\ocelot.json",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\ApiGateway0031\\ocelot.json",
+              "RelativeToolTip": "ApiGateway0031\\ocelot.json",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T09:39:43.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Program.cs",
+              "RelativeDocumentMoniker": "TaskService0031\\Program.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Program.cs",
+              "RelativeToolTip": "TaskService0031\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:37:28.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\appsettings.json",
+              "RelativeDocumentMoniker": "EventService0031\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\appsettings.json",
+              "RelativeToolTip": "EventService0031\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T09:06:53.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251018094404_Auth.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Migrations\\20251018094404_Auth.cs",
+              "RelativeDocumentMoniker": "EventService0031\\Migrations\\20251018094404_Auth.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Migrations\\20251018094404_Auth.cs",
+              "RelativeToolTip": "EventService0031\\Migrations\\20251018094404_Auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:44:04.692Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskService0031\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\appsettings.json",
+              "RelativeToolTip": "TaskService0031\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T09:39:03.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\appsettings.json",
+              "RelativeDocumentMoniker": "GuestService0031\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\appsettings.json",
+              "RelativeToolTip": "GuestService0031\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T09:24:33.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TasksController0031.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Controllers\\TasksController0031.cs",
+              "RelativeDocumentMoniker": "TaskService0031\\Controllers\\TasksController0031.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Controllers\\TasksController0031.cs",
+              "RelativeToolTip": "TaskService0031\\Controllers\\TasksController0031.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:25:01.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskDbContext0031.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Data\\TaskDbContext0031.cs",
+              "RelativeDocumentMoniker": "TaskService0031\\Data\\TaskDbContext0031.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Data\\TaskDbContext0031.cs",
+              "RelativeToolTip": "TaskService0031\\Data\\TaskDbContext0031.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:35:53.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\ApiGateway0031\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiGateway0031\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\ApiGateway0031\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiGateway0031\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T10:14:45.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Task0031.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Models\\Task0031.cs",
+              "RelativeDocumentMoniker": "TaskService0031\\Models\\Task0031.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Models\\Task0031.cs",
+              "RelativeToolTip": "TaskService0031\\Models\\Task0031.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:36:45.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251018100932_Auth.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Migrations\\20251018100932_Auth.cs",
+              "RelativeDocumentMoniker": "TaskService0031\\Migrations\\20251018100932_Auth.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Migrations\\20251018100932_Auth.cs",
+              "RelativeToolTip": "TaskService0031\\Migrations\\20251018100932_Auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:09:32.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\ApiGateway0031\\Program.cs",
+              "RelativeDocumentMoniker": "ApiGateway0031\\Program.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\ApiGateway0031\\Program.cs",
+              "RelativeToolTip": "ApiGateway0031\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:40:15.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EventService0031\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EventService0031\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T09:40:26.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251018100859_Auth.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Migrations\\20251018100859_Auth.cs",
+              "RelativeDocumentMoniker": "GuestService0031\\Migrations\\20251018100859_Auth.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Migrations\\20251018100859_Auth.cs",
+              "RelativeToolTip": "GuestService0031\\Migrations\\20251018100859_Auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:08:59.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GuestService0031\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GuestService0031\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T09:41:23.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TaskService0031\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\TaskService0031\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TaskService0031\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T09:42:02.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Guest0033.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Models\\Guest0033.cs",
+              "RelativeDocumentMoniker": "GuestService0031\\Models\\Guest0033.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Models\\Guest0033.cs",
+              "RelativeToolTip": "GuestService0031\\Models\\Guest0033.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:22:41.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GuestDbContext0031.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Data\\GuestDbContext0031.cs",
+              "RelativeDocumentMoniker": "GuestService0031\\Data\\GuestDbContext0031.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\GuestService0031\\Data\\GuestDbContext0031.cs",
+              "RelativeToolTip": "GuestService0031\\Data\\GuestDbContext0031.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:21:53.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Event0031.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Models\\Event0031.cs",
+              "RelativeDocumentMoniker": "EventService0031\\Models\\Event0031.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Models\\Event0031.cs",
+              "RelativeToolTip": "EventService0031\\Models\\Event0031.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:01:30.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EventDbContext0031.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Data\\EventDbContext0031.cs",
+              "RelativeDocumentMoniker": "EventService0031\\Data\\EventDbContext0031.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Data\\EventDbContext0031.cs",
+              "RelativeToolTip": "EventService0031\\Data\\EventDbContext0031.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:00:11.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EventsController0031.cs",
+              "DocumentMoniker": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Controllers\\EventsController0031.cs",
+              "RelativeDocumentMoniker": "EventService0031\\Controllers\\EventsController0031.cs",
+              "ToolTip": "C:\\Users\\Pamudi\\Downloads\\WeddingPlanner0031 1\\WeddingPlanner0031\\EventService0031\\Controllers\\EventsController0031.cs",
+              "RelativeToolTip": "EventService0031\\Controllers\\EventsController0031.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T08:57:57.771Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

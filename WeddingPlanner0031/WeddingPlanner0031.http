@@ -1,0 +1,6 @@
+@WeddingPlanner0031_HostAddress = http://localhost:5147
+
+GET {{WeddingPlanner0031_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "EventService0031\\EventService0031.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "GuestService0031\\GuestService0031.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TaskService0031\\TaskService0031.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ApiGateway0031\\ApiGateway0031.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
